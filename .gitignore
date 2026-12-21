@@ -1,0 +1,7 @@
+node_modules/
+.local/
+.pnpm-store/
+test-results/
+playwright-report/
+*.zip
+.env*

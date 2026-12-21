@@ -1,0 +1,15 @@
+{
+  "name": "gha-hotel-search",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:hotel": "playwright test tests/hotel-search.spec.js",
+    "test:registration": "playwright test tests/registration.spec.js",
+    "report": "playwright show-report",
+    "check": "playwright test --list --reporter=list"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.62.1"
+  }
+}
