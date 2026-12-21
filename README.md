@@ -1,12 +1,12 @@
 # GHA DISCOVERY | Hotel search automation
 
-**QA Automation Engineer homework ? Option 1**
+**QA Automation Engineer Homework | Option 1**
 
 Can a guest search for a three-night stay in Dubai and narrow the results to Anantara hotels? Two Playwright tests cover this journey and the calendar restriction on past dates.
 
 ## Quick start
 
-Install Node.js 24 with npm and desktop Google Chrome. Extract the ZIP and open a terminal in the folder containing `package.json`.
+Install Node.js 24 with npm and desktop Google Chrome. Clone this repository or download and extract the ZIP from GitHub. Then open a terminal in the project folder containing `package.json`.
 
 ```sh
 npm ci
